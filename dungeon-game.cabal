@@ -1,0 +1,26 @@
+cabal-version:   3.12
+name:            dungeon-game
+version:         0.1.0.0
+license:         NONE
+author:          Roman Balayar
+maintainer:      romanbalayar@gmail.com
+build-type:      Simple
+extra-doc-files: CHANGELOG.md
+
+common warnings
+    ghc-options: -Wall
+
+executable dungeon-game
+    import:           warnings
+    main-is:          Main.hs
+    other-modules:    Types,
+                      Game,
+                      Rendering,
+                      Dungeon,
+                      Pathfinding
+    build-depends:    base ^>=4.18.3.0,
+                      gloss ^>=1.13.2.2,
+                      random ^>=1.2.1,
+                      containers ^>=0.6.7
+    hs-source-dirs:   app
+    default-language: Haskell2010
