@@ -1,0 +1,25 @@
+# Haskell build artifacts
+dist-newstyle/
+dist/
+.stack-work/
+
+# Cabal
+cabal.project.local
+cabal.project.local~
+*.cabal.sandbox.config
+
+# Compiled files
+*.hi
+*.o
+*.exe
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
